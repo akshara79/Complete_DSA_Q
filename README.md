@@ -22,6 +22,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0053-maximum-subarray](https://github.com/akshara79/Complete_DSA_Q/tree/master/0053-maximum-subarray) |
 | [0075-sort-colors](https://github.com/akshara79/Complete_DSA_Q/tree/master/0075-sort-colors) |
 | [0136-single-number](https://github.com/akshara79/Complete_DSA_Q/tree/master/0136-single-number) |
+| [2090-k-radius-subarray-averages](https://github.com/akshara79/Complete_DSA_Q/tree/master/2090-k-radius-subarray-averages) |
 | [3467-transform-array-by-parity](https://github.com/akshara79/Complete_DSA_Q/tree/master/3467-transform-array-by-parity) |
 ## Bit Manipulation
 |  |
@@ -106,4 +107,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3723-maximize-sum-of-squares-of-digits](https://github.com/akshara79/Complete_DSA_Q/tree/master/3723-maximize-sum-of-squares-of-digits) |
+## Sliding Window
+|  |
+| ------- |
+| [2090-k-radius-subarray-averages](https://github.com/akshara79/Complete_DSA_Q/tree/master/2090-k-radius-subarray-averages) |
 <!---LeetCode Topics End-->
